@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Now</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f5f5f5;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            margin: 10px 0;
+            padding: 8px;
+        }
+
+        button {
+            background: purple;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Order Your Website</h2>
+
+<form action="https://formspree.io/f/mvzdqoen" method="POST">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+
+    <input type="email" name="email" placeholder="Email ID" required>
+
+    <input type="text" name="phone" placeholder="Mobile Number" required>
+
+    <textarea name="address" placeholder="Your Address" required></textarea>
+
+    <button type="submit">Submit Order</button>
+
+</form>
+
+</body>
+</html>
